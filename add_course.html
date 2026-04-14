@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home_course organizer</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>Add a New Course</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Course Details</h2>
+            <form>
+                <label for="course-name">Course Name:</label>
+                <br>
+                <input type="text" id="course-name" name="course-name" required>
+                <br>
+
+                <label for="instructor">Instructor:</label>
+                <br>
+                <input type="text" id="instructor" name="instructor" required>
+                <br>
+
+                <label for="credit-hours">Credit Hours:</label>
+                <br>
+                <input type="number" id="credit-hours" name="credit-hours" min="1" max="5" required>
+                <br>
+
+                <label for="notes">Notes:</label>
+                <br>
+                <textarea id="notes" name="notes" rows="8" cols="60"></textarea>
+                <br>
+
+                <input type="submit" value="Add Course">
+                 <button type="reset">Reset</button>
+            </form>
+        </section>
+<footer>
+    <p>&copy; 2026 course organizer designed by nour mohamed abd elaziz. all rights reserved.</p> <p>internet technology task</p>
+</footer>
+</body>
+</html>
